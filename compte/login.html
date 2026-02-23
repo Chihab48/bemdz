@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheets" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheets" href="bemdz\Login.gif">
+
+
+  
+<head>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     }
+   body{
+    background: linear-gradient(to bottom right,rgb(17, 145, 250),transparent);/*rgb(5, 213, 245)*/
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+   }
+   .write{
+    background:rgba(255,255,255,0.3);
+    border-radius:30px;
+    width:80%;
+    height: 80%;
+
+   }
+
+
+.write .two{
+  width:40%;
+  /*_______________________________border: dotted black 10px;______________________________*/
+  display:inline-table;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.write .two label{
+  text-transform: uppercase ;
+  margin-bottom:5px;
+}
+legend{
+  margin-top:30px;
+  font-size:xx-large;
+  font-weight: 700;
+}
+img{
+    width:60%;
+    background-size:cover;
+    background-position:center;
+    
+  }
+  
+label{
+  display:block;
+  margin-top:20px;
+  
+}
+input{
+  height:30px;
+  width:250px;
+  
+}
+
+.write .button{
+  
+  width:65%;
+  margin:auto;
+  justify-content: center;
+  align-items: center;
+  text-align: right;
+  display:block;
+}
+button{  
+  width:70px;
+  height:30px;
+  margin-top:20px;
+  margin-bottom:20px;  
+}
+div{
+  display:inline-flex;
+}
+.forget{
+  display:block;
+  margin:auto;
+
+}
+.forget:hover{
+  color:blueviolet;
+}
+.social-icons{
+  display: inline;
+  margin: 30px 20px;
+  align-items:center;
+}
+ div .submit{
+  margin-top:20px;
+}
+
+  </style>
+  <title>Document</title>
+</head>
+<body>
+  
+<div class="write">
+  
+    <img src="login-animate.svg">
+  <div class="two">
+    <form action="">
+      <!--______________<fieldset></fieldset>__put the labelS and inputS in it,it make border-->
+        <legend>Login page</legend>
+        <label for="name">username</label>
+    <input  id="name" type="text" name="name" placeholder="Username" required>
+  
+    <label for="email">email</label>
+    <input  id="email" type="email" name="email" placeholder="Email" required><!--value="@gmail.com" -->
+    
+    <label for="password">password</label>
+    <input id="password" type="password"  name="password" placeholder="Password" required>
+    <div class="submit">
+      <input  type="submit" value="submit">
+    </div>
+      
+      
+    </form>
+    
+    
+    <!--<div class="button">
+      <button>Submit</button>
+    </div>-->
+    
+    <!-- <a href=""  class="forget">forget password</a>
+    <div>
+      <a href="" class="social-icons"><i class="fa-brands fa-google"></i></a>
+      <a href="" class="social-icons"><i class="fa-brands fa-facebook"></i></a>
+      <a href="" class="social-icons"><i class="fa-brands fa-instagram"></i></a>
+    </div>-->
+
+  </div>
+  
+
+</div>
+
+
+
+
+
+
+
+
+<script src="https://kit.fontawesome.com/c6d193078e.js" crossorigin="anonymous"></script>
+</body>
+</html>

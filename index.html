@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+*{
+  margin:0;
+  padding:0;
+  color:rgb(15, 15, 14);
+}
+body{
+  height:100vh;
+  width:100%;
+  background: linear-gradient( rgb(59, 250, 120),#86d1b8,transparent);
+  background-repeat:no-repeat;
+}
+nav{
+  width:100%;
+}
+
+.container{
+width:100%;
+
+display:flex;
+justify-content: space-between;
+padding-top :20px;
+padding-bottom: 20px;
+
+}
+.container a{
+  text-decoration: none;
+}
+.nav{
+  display:flex;
+  list-style: none;
+  gap:20px;
+}
+ul li a{
+  display:flex;
+  gap:3px;
+  padding-right:10px;
+  margin-right: 5px;
+}
+ .bemdz{
+  padding-left:10px;
+  font-size: xx-large;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-weight: 700;
+}
+a:hover{
+  background: rgb(252, 253, 249);
+  border-radius: 3px;
+  padding:5px 5px ;
+  transition: 0.3s;
+}
+/*_________________la partie de section (video +text +choix)_______________*/
+.concept-container{
+  width:80%;
+  height:auto;
+  background:transparent;
+  justify-content: center;
+  align-items: center;
+  margin: 2.5% auto;
+  
+  
+  
+}
+.video-container{
+ width:100%;
+ height:300PX;
+ background: #b9bfbb;
+ justify-content: center;
+ align-items: center;
+ margin:auto;
+}
+.concept-text{
+  margin-bottom: 10px;
+  direction:rtl;
+  
+}
+.concept-text .text{
+  display:inline;
+  list-style: inside decimal;
+}
+/*.concept-text .text li{
+  
+}*/
+
+/*___________________la partie de choix__________________________*/
+.choix-h{
+  direction: rtl;
+}
+.choix{
+  display:flex;
+  justify-content: center;
+}
+.choix-div{
+ background: #49d877;
+ width: 20%;
+ height:200px;
+ margin:20px;
+ text-align: center;
+ padding:5px auto;
+ border-radius: 10px;
+
+}
+button{
+  width:100%;
+  padding:5px 5px;
+
+}
+
+/*_____________________la partie de organisation avec media________________________*/
+
+@media(min-width:100px)and (max-width:700px){
+  ul p{
+    display: none;
+    gap:auto;
+  }
+  
+  
+  
+}
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Document</title>
+</head>
+<body>
+  
+    <nav>
+      <div class="container">
+        <!--BEM-DZ-->
+        <a href="#"  class="bemdz">bemdz</a>
+        <ul class="nav">
+          <!--HOME-->
+          <li>
+            <a href="">
+              <i class="fa-solid fa-cog"></i>
+              <p>التعلم</p>
+            </a>
+          </li>
+          <!--compte-->
+          <li>
+            <a href="dashboard.html">
+              <i class="fa-solid fa-cog"></i>
+              <p>الحساب</p>
+            </a>
+          </li>
+          <!--contact-->
+          <li>
+            <a href="">
+              <i class="fa-solid fa-cog"></i>
+              <p>التواصل معنا</p>
+            </a>
+          </li>
+          <!--bibliotheque unfixed-->
+          <li>
+            <a href="">
+              <i class="fa-solid fa-cog"></i>
+              <p>المكتبة</p>
+            </a>
+          </li>
+          <!--coffee-room unfixed-->
+          <li>
+            <a href="">
+              <i class="fa-solid fa-cog"></i>
+              <p>الدردشة</p>
+            </a>
+          </li>
+          <!--announces-->
+          <li>
+            <a href="">
+              <i class="fa-solid fa-cog"></i>
+              <p>الرسائل</p>
+            </a>
+          </li>
+          <!--follow us unfixed-->
+          <li>
+            <a href="" class="follow">
+              <i class="fa-solid fa-cog"></i>
+              <p>تابعنا</p>
+            </a>
+          </li>
+          
+        </ul>
+      </div>
+    </nav>
+  
+
+  <div class="concept-container">
+    <div class="video-container">
+      <video src=""></video>
+    </div>
+
+    <!--concept-text-->
+
+    <div class="concept-text">
+      <h2>الميزات</h2>
+        <ul class="text">
+          <li>مسار تعلم مرن و متوافق</li>
+          <li>شامل للبرنامج الدراسي</li>
+          <li>مدعم بتمارين وافكار جديدة و مفصل للمنهجية</li>
+        </ul>
+    </div>
+   <!--__________________________________#####################_________________________________-->
+   <h2 class="choix-h">الشعب المتاحة</h2>
+    <div class="choix">
+        
+        <!--science-->
+        
+          <div class="choix-div">
+            <h3>شعبة علوم تجريبية</h3>
+            <p>برنامج مكثف للمواد الاساسية مع تسهيل الية الحفظ و الفهم لمواد الحفظ و المواد الادبية</p>
+            <a href="login.html"><button>ابدا الان</button></a>
+          </div>
+        
+        <!--math-technique-->
+        
+          <div class="choix-div">
+            <h3>شعبة رياضي-تقني</h3>
+            <p></p>
+            <a href="#"><button disabled>غير متاح حاليا</button></a>
+          </div>
+        
+        <!--mathelem-->
+        
+          <div class="choix-div">
+            <h3>شعبة رياضيات</h3>
+            <p></p>
+            <a href="#"><button disabled>غير متاح حاليا</button></a>
+          </div>
+        
+        <!--gestion-->
+        
+          <div class="choix-div">
+            <h3>شعبة تسيير و اقتصاد</h3>
+            <p></p>
+            <a href="#"><button disabled>غير متاح حاليا</button></a>
+          </div>
+        
+        <!--langue-->
+        
+          <div class="choix-div">
+            <h3>شعبة لغات</h3>
+            <p></p>
+            <a href="#"><button disabled>غير متاح حاليا</button></a>
+          </div>
+        
+       
+    </div>
+  </div>
+
+  
+
+<!--________________________________________________________________________________-->
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    *{
+      padding:0;
+      margin:0;
+      color:white;
+      direction: rtl;
+    }
+    body{
+      background-color:rgb(212, 204, 204);
+    }
+    .menu{
+      background-color: rgb(50, 54, 54);
+      width:200px;
+      height:100vh;
+      padding:20px;      
+    }
+  
+    ul{
+      list-style:none;
+      position:relative;
+      height:100%;
+    }
+    ul li a{
+      display: block;
+      text-decoration:none;
+      padding:10px;
+      margin:15px 0;
+      display:flex;
+      align-items:center;
+      gap:30px;
+      
+    }
+    ul li a:hover{
+      background-color: rgb(199, 149, 149);
+      transition:2s;
+    }
+
+    /*__________________________________for log out_______________________________*/
+
+
+     ul .logout {
+      position:static;
+      
+      width:100%;
+    }
+    .logout a{
+      background-color: #e16767;
+    }
+    
+    ul li a i{
+      font-size:20px;
+      
+    }
+
+
+    /*___________________________for imagr of profile________________________*/
+
+    .image-box .none{
+      width:50px;
+      height:50px;
+      border:red;
+      border-radius:50%;
+      overflow:hidden;
+    }
+    .none img{
+      width:100%;
+      
+    }
+    ul .profile .image-box .none:hover{
+      background: none;
+    }
+    
+    ul .profile .image-box{
+      display:flex;
+      align-items:center;
+      gap:20px;
+    }
+  
+
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Document</title>
+</head>
+<body>
+  <div class="menu">
+    <ul>
+
+      <li class="profile">
+          <div class="image-box">
+            <a href="" class="none"><img src="compte/login-animate.svg" alt=""></a>
+            <h2>chihab</h2>
+          </div>
+      </li>
+
+      <li>
+          <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            <p>الرئيسية</p>
+          </a>    
+      </li>
+ 
+      <li>
+        <a href="">
+          <i class="fa-solid fa-book"></i>
+          <p>التعلم</p>
+        </a>
+        
+      </li>
+
+      <li>
+        <a href="">
+          <i class="fa-solid fa-book"></i>
+          <p>ملاحظاتي</p>
+        </a>
+        
+      </li>
+      
+      <li>
+        <a href="">
+          <i class="fa-solid fa-chart-pie"></i>
+          <p>المهام المنجزة</p>
+        </a>  
+      </li>
+
+
+      <li>
+        <a href="programe-tabl.html">
+          <i class="fa-solid fa-table"></i>
+          <p>البرنامج</p>
+        </a>
+      
+      </li>
+
+      
+
+      <li>
+        <a href="">
+          <i class="fa-solid fa-pencil"></i>
+          <p>منشوراتي</p>
+        </a>  
+      </li>
+       <!--
+      <li>
+        <a href="">
+          <i class="fa-solid fa-star"></i>
+          <p>المفضلة</p>
+        </a>  
+      </li>
+
+      <li>
+        <a href="">
+          <i class="fa-solid fa-clock"></i>
+          <p>المنبه</p>
+        </a>
+        
+      </li>-->
+
+      <li>
+        <a href="">
+          <i class="fa-solid fa-book"></i>
+          <p>سلة الكتب</p>
+        </a>
+        
+      </li>
+
+
+      <li class="logout">
+        <a href="">
+          <i class="fas fa-sign-out"></i>
+          <p>Log out</p>
+        </a>
+      </li>
+
+    </ul>
+  </div>
+
+
+  
+</body>
+</html>

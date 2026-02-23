@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+*{
+  margin:0;
+  padding:0;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+  height:100vh;
+  width:100%;
+ background:linear-gradient(black,rgb(60, 57, 57));
+ display:flex;
+ justify-content:center;
+ align-items:center;
+}
+.container{
+  width:80%;
+  height:80%;
+  background: rgba(255,255,255,0.1);
+  border-radius:20px;
+  overflow:hidden;
+  
+}
+body::after{
+  content:'';
+  width:100%;
+  height:100%;
+  background: red;
+  position:absolute;
+  z-index:-1;
+  clip-path:circle(40% at bottom right);
+
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  width:80%;
+  margin:auto;/*to put in center*/
+  padding:20px 0;
+}
+nav .one{
+  color:white;
+  text-decoration:none;
+  text-transform:capitalize;
+  font-size:32px;
+  font-weight:700;
+  letter-spacing:3px;
+
+}
+nav ul li{
+ display:inline-block;
+ margin:0 10px;
+}
+nav ul li a {
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  font-weight:500px;
+}
+nav ul li a:hover{
+  color:blue;
+}
+
+.content{
+  width:90%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  height:100%;
+  margin:auto;
+}
+.content .text {
+ width:40%;
+ color:white;
+}
+h2{
+  font-size:30px;
+  font-weight:5OO;
+  letter-spacing:2px;
+}
+p{
+  font-size:20px;
+  line-height:25px;
+  margin:10 0;
+}
+.content .image{
+  width:40%;
+}
+.content .img img{
+  width:350px;
+  height:300px;
+  margin:auto;
+}
+@media (min-width:100px) and  (max-width:700px){
+  .content .img img{
+  width:200px;
+}
+}
+
+  </style>
+  <title>Document</title>
+</head>
+<body>
+  
+  <div class="container">
+    <nav>
+      <a  class="one" href="">brand</a><!--bemdz-->
+      <ul>
+        <li><a href="">compte</a></li>
+        <li><a href="">support</a></li>
+        <li><a href="">follow us</a></li><!--coffee-room-->
+        <li><a href="">contact</a></li><!--bib-->
+      </ul>
+    </nav>
+    <div class="content">
+      <div class="text">
+        <h2>name of brand<br>Title</br></h2>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, aut delectus possimus officia nemo explicabo nesciunt ullam tenetur numquam corrupti.</p>
+      </div> 
+      <div class="img">
+        <img src="login-animate.svg" title="hello">
+      </div>
+    </div>
+  </div>
+
+
+
+</body>
+</html>
